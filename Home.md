@@ -22,6 +22,6 @@ In this project, we use a Raspberry Pi model B running Raspbian Jessie. Jessie w
 
 The actual web server we used is a Node.js express server that hosts a main website and an admin console. The main website is what the users see when they're scouting. They'll be presented with multiple fields to fill out while they're watching teams play matches. The console is used to manage mistakes in data like typos, duplicates, etc. Trust me, it happens all the time.
 
-The data is stored in a MariaDB Database on the Pi. This is so you can use any graphical interface you want to access the data. In our case, we used an Excel spreadsheet linked to the data so we could get pretty graphs and cool colors. (Also, it's one less graphical interface I actually have to make)
+The data is stored in a MySQL Database on the Pi. This is so you can use any graphical interface you want to access the data. In our case, we used an Excel spreadsheet linked to the data so we could get pretty graphs and cool colors. (Also, it's one less graphical interface I actually have to make)
 
 The cool thing about this project is that it's extremely flexible. Don't like my UI for the scouting app? Ouch, my feelings, but whatever, just make your own website. Don't like messing with HTML and Javascript? That's cool, me neither and I do it anyways, but you don't have to! Once the PAN is set up, you can do whatever you damn please, whether that be a native app, a different kind of website, or some other weird solution, the sky's the limit.

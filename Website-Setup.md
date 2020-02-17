@@ -57,4 +57,4 @@ Then we'll enable it and reboot to see it in action:
 sudo systemctl enable node-server.service
 sudo reboot
 ```
-Tada! You're done! You can now use your favorite data viewer to access the MySQL database and check out your data, all over Bluetooth! I've included the Excel file we use in this repository.
+Tada! You're done! You can now connect any device to the server and start collecting data. As data is collected, you can access the MySQL database via the PAN server, as well, and use your favorite data viewing software to analyze it. I've included in this repository the Excel file we use.

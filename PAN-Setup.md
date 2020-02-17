@@ -20,6 +20,7 @@ sudo chmod 755 /usr/local/bin/bt-pan.py
 ```
 Next, we'll edit the `/etc/network/interfaces` file and paste the following at the bottom (or anywhere, doesn't matter).
 ```
+...
 auto pan0
 iface pan0 inet dhcp
 	bridge_stp off
@@ -27,6 +28,7 @@ iface pan0 inet dhcp
 ```
 Then, we'll uncomment or add the following line in the `/etc/bluetooth/main.conf` file, if it doesn't already exist.
 ```
+...
 DiscoverableTimeout = 0
 ```
 Restart the networking service.

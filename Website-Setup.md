@@ -14,7 +14,7 @@ sudo cp -r $n/{bin,lib,share} /usr/local
 ```
 Don't worry if it looks weird, I don't get it either, all it does is configure it so Node can be run from root and any user.
 
-At this point, we can run the server, but we need to set up the database to store all of the data before we can really get things moving. Let's do that now:
+At this point, we can run the server, but first we need to set up the database to store all of the data before we can really get things moving. Let's do that now:
 
 First, let's install one last package:
 ```
@@ -37,7 +37,7 @@ FLUSH PRIVILEGES;
 ```
 Theoretically, we're done at this point, but wait, there's more! Similar to setting up the PAN Server, it'd be nice to make a couple scripts that can run the Node file on boot. This is why we did that weird download of Node.js and also put everything in the `/usr/src/` folder.
 
-First, let's make another service file at `/etc/systemd/system/node-server.service` and paste the following contents:
+First, let's make another service file at `/etc/systemd/system/node-server.service` and paste the following contents, where `<team>` and `<password>` are the fields we entered earlier when we configured the database:
 ```
 [Unit]
 Description=Node Scouting Server
@@ -45,7 +45,7 @@ After=bt-agent.service
 Requires=bt-agent.service
 
 [Service]
-ExecStart=/usr/local/bin/node /usr/src/scouting-bt-server/server.js
+ExecStart=/usr/local/bin/node /usr/src/scouting-bt-server/server.js <team> <password>
 
 [Install]
 WantedBy=multi-user.target
@@ -55,4 +55,4 @@ Then we'll enable it and reboot to see it in action:
 sudo systemctl enable node-server.service
 sudo reboot
 ```
-Tada! You're done! You can now connect any device to the server and start collecting data. As data is collected, you can access the MySQL database via the PAN server, as well, and use your favorite data viewing software to analyze it. I've included in this repository the Excel file we use.
+Tada! You're done! You can now connect any device to the server and start collecting data. As data is collected, you can access the MySQL database via the PAN server and use your favorite data viewing software to analyze it. I've included in this repository the Excel file we use.

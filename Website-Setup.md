@@ -47,7 +47,7 @@ After=bt-agent.service
 Requires=bt-agent.service
 
 [Service]
-ExecStart=/usr/local/node /usr/src/scouting-bt-server/server.js
+ExecStart=/usr/local/bin/node /usr/src/scouting-bt-server/server.js
 
 [Install]
 WantedBy=multi-user.target
@@ -57,3 +57,4 @@ Then we'll enable it and reboot to see it in action:
 sudo systemctl enable node-server.service
 sudo reboot
 ```
+Tada! You're done!

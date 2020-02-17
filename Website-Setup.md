@@ -12,7 +12,7 @@ n=${n%/bin/node}; \
 chmod -R 755 $n/bin/*; \
 sudo cp -r $n/{bin,lib,share} /usr/local
 ```
-Don't worry if it looks weird, I don't get it either, all it does is configure it so node can be run from root and any user.
+Don't worry if it looks weird, I don't get it either, all it does is configure it so Node can be run from root and any user.
 
 At this point, we can run the server, but we need to set up the database to store all of the data before we can really get things moving. Let's do that now:
 

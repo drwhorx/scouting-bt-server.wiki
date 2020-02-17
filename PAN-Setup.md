@@ -85,4 +85,4 @@ sudo systemctl enable bt-pan.service
 sudo systemctl enable bt-agent.service
 sudo reboot
 ```
-And badda bing badda boom you got yourself a seamless startup process for your PAN service. At this point, you can stop the process here and do your own thing, unless you want to use our scouting setup, in which case you can continue onto the next part
+And badda bing badda boom you got yourself a seamless startup process for your PAN service. At this point, you can stop the process here and do your own thing, unless you want to use our scouting setup, in which case you can continue onto the next part, [Website Setup](https://github.com/drwhorx/scouting-bt-server/wiki/Website-Setup)

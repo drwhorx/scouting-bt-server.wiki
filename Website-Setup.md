@@ -57,4 +57,4 @@ Then we'll enable it and reboot to see it in action:
 sudo systemctl enable node-server.service
 sudo reboot
 ```
-Tada! You're done!
+Tada! You're done! You can now use your favorite data viewer to access the MySQL database and check out your data, all over Bluetooth! I've included the Excel file we use in this repository.

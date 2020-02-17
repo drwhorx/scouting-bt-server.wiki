@@ -3,7 +3,7 @@ The views expressed in this wiki do not represent those of FRC Team 5530
 
 Please don't sue me
 ## Greetings!
-This is the main page for FRC Team 5530's Bluetooth Scouting Network. If you wish, you can skip right to the [setup](https://github.com/drwhorx/scouting-bt-server/wiki/Setup) section to get started. This system makes use of the Bluetooth protocol PAN (Personal Area Network) to connect almost any device to a host server (in this case, a Raspberry Pi) and transmit data with as little setup on the spot as possible. The main goals when creating this project were the following:
+This is the main page for FRC Team 5530's Bluetooth Scouting Network. If you wish, you can skip right to the [setup](https://github.com/drwhorx/scouting-bt-server/wiki/PAN-Setup) section to get started. This system makes use of the Bluetooth protocol PAN (Personal Area Network) to connect almost any device to a host server (in this case, a Raspberry Pi) and transmit data with as little setup on the spot as possible. The main goals when creating this project were the following:
 * Initialize some sort of communication network that can transmit Scouting data between devices.
 * Complies with FRC Event Rule E12:
 > **No wireless communication.** Teams may not set up their own 802.11a/b/g/n/ac (2.4GHz or 5GHz) wireless communication (e.g. access points or ad-hoc networks) in the venue.

@@ -22,31 +22,32 @@ Next, we'll edit the `/etc/network/interfaces` file and paste the following at t
 ```
 ...
 auto pan0
-iface pan0 inet dhcp
+iface pan0 inet manual
 	bridge_stp off
 	bridge_ports eth0
+```
+Now we need to edit the `etc/dhcpcd.conf` file to set our custom IP for the server. Insert the following towards the top of the file and change the X's to whatever you want. I recommend the first two and last two digits of your team number, so it's easy to memorize:
+```
+interface eth0
+static ip_address=192.168.XX.XX/24
+nolink
+
+interface pan0
+static ip_address=192.168.XX.XX/24
+nolink
 ```
 Then, we'll uncomment or add the following line in the `/etc/bluetooth/main.conf` file, if it doesn't already exist.
 ```
 ...
 DiscoverableTimeout = 0
 ```
-Restart the networking service.
-```
-sudo service networking restart
-```
-You should now see the new PAN adapter under your network devices and retrieve the IP we'll need to access it.
+Reboot to see the changes take effect. You should now see the new PAN adapter under your network devices.
 ```
 ifconfig
 ```
-Create the new bridge device.
-```
-modprobe bnep
-```
-Configure the Bluetooth adapter to accept new traffic and start up the PAN adapter.
+Configure the Bluetooth adapter to accept new traffic.
 ```
 sudo hciconfig hci0 lm master,accept
-sudo ip link set pan0 up
 ```
 Initialize the server and agent.
 ```

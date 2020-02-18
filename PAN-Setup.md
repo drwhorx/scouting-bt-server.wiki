@@ -77,7 +77,7 @@ After=bt-pan.service
 Requires=bt-pan.service
 
 [Service]
-ExecStart=/usr/local/bin/blueagent5.py -c NoInputNoOutput
+ExecStart=/usr/local/bin/blueagent5.py
 
 [Install]
 WantedBy=multi-user.target

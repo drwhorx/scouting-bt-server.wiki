@@ -26,7 +26,7 @@ iface pan0 inet manual
 	bridge_stp off
 	bridge_ports eth0
 ```
-Now we need to edit the `etc/dhcpcd.conf` file to set our custom IP for the server. Insert the following towards the top of the file and change the X's to whatever you want. I recommend the first two and last two digits of your team number, so it's easy to memorize:
+Now we need to edit the `/etc/dhcpcd.conf` file to set our custom IP for the server. Insert the following towards the top of the file and change the X's to whatever you want. I recommend the first two and last two digits of your team number, so it's easy to memorize:
 ```
 interface eth0
 static ip_address=169.254.XX.XX/24

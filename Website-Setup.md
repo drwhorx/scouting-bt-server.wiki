@@ -1,18 +1,5 @@
 ## Oh, well, hello there!
-It's nice to see you decided to stick around. Here's where we'll be setting up the website our team uses. First, I recommend you clone this repository in your `/usr/src/` folder; it'll make sense later. Then, we need to install the latest Node.js version using NVM (Node Version Manager):
-```
-git clone https://github.com/creationix/nvm.git ~/.nvm
-sudo echo "source ~/.nvm/nvm.sh" >> ~/.bashrc && sudo echo "source ~/.nvm/nvm.sh" >> ~/.profile
-nvm install --lts
-```
-Now we need to enable root access to our Node.js executable:
-```
-n=$(which node); \
-n=${n%/bin/node}; \
-chmod -R 755 $n/bin/*; \
-sudo cp -r $n/{bin,lib,share} /usr/local
-```
-Don't worry if it looks weird, I don't get it either, all it does is configure it so Node can be run from root and any user.
+It's nice to see you decided to stick around. Here's where we'll be setting up the website our team uses. First, I recommend you clone this repository in your `/usr/src/` folder; it'll make sense later. Next, install Node.js. There are many ways to do it and it's often dependent on what version of raspbian you have, so you're on your own on this one, just make sure the file location in the service file we create later matches the install location for your system. If not, just edit the service file.
 
 At this point, we can run the server, but first we need to set up the database to store all of the data before we can really get things moving. Let's do that now:
 
